@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://suoxim3.github.io/yingtaoyinab/sitemap.xml
